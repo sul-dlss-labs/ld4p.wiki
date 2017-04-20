@@ -15,3 +15,7 @@ Also consider the OCLC/VIAF research project to link VIAF with dbpedia, e.g.
 Also interesting commentary and code on VIAF (may be outdated now) in these pages:
 - https://gist.github.com/nichtich/832052
 - https://inkdroid.org/2012/05/15/diving-into-viaf/
+
+### Discussion points
+
+We discussed this and related issues of harvesting LOD resources, both during batch conversions of existing records and for creation of new records.  We identified that LOD systems will need to expose and maintain reconciliation systems; a possible topic for the LD4* partners is to identify common needs to support reconciliation, both internally and across institutions. There could be useful collaboration around defining a reconciliation API and related implementation work.  We also identified that LOD resources like sameas.org can provide useful LOD linking services.
