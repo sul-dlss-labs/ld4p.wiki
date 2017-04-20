@@ -1,4 +1,3 @@
-## Reconciliation of authorities using linked data services
 
 ## Prior LD4L-1 project
 
